@@ -1,0 +1,8 @@
+# Release binaries and checksums are attached to GitHub Releases, not tracked in Git history
+releases/
+*.apk
+*.jks
+*.keystore
+keystore.properties
+.DS_Store
+Thumbs.db
