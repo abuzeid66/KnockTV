@@ -16,6 +16,18 @@
 
 ---
 
+## 🎬 Live Preview
+
+<p align="center">
+  <img src="assets/knocktv-demo.gif" alt="KnockTV Live Demo — Motion Popup, On-Device AI Face Recognition & Two-Way Talk" width="760"/>
+</p>
+
+| ⚡ Instant Motion Corner Popup | 🤖 On-Device AI Face Greeting | 🎤 Full-Screen PTZ & Two-Way Talk |
+| :---: | :---: | :---: |
+| <img src="assets/preview-motion-popup.png" alt="Motion Popup" width="280"/> | <img src="assets/preview-face-greeting.png" alt="AI Face Greeting" width="280"/> | <img src="assets/preview-fullscreen-talk.png" alt="Full Screen PTZ and Talk" width="280"/> |
+
+---
+
 ## ✨ Key Features
 
 - **⚡ Instant Motion Corner Popup (Overlay):** Automatically pops up a live corner window over YouTube, Netflix, IPTV, or any app the moment your camera detects motion via ONVIF — without pausing what you're watching.
