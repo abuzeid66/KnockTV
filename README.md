@@ -28,6 +28,20 @@
 
 ---
 
+## 📱 KnockTV Mobile Remote App (Installable PWA)
+
+Control and configure your Android TV camera from **Android or iPhone** — **no App Store or Play Store required**, and works both **on your home Wi-Fi AND remotely over 4G/5G from anywhere**!
+
+<p align="center">
+  <img src="assets/preview-mobile-pwa.png" alt="KnockTV Remote Mobile PWA — Camera Setup, AI Faces & Rotating Sounds, Alerts" width="840"/>
+</p>
+
+- **One-Scan Pairing & Install:** Open **QR Setup** inside KnockTV on your TV, scan the QR code with your phone to open **[https://knocktv-app.pages.dev](https://knocktv-app.pages.dev)**, and tap **📲 Install App** (or *Add to Home Screen*) to install KnockTV as a standalone app icon on your phone.
+- **Works on Wi-Fi & 4G/5G:** Manage camera settings, auto-discover ONVIF cameras on your home Wi-Fi, enroll family face photos, upload **multiple auto-rotating greeting sounds per person**, test chimes, and trigger **Test Popup** on your TV even while away from home.
+- **Zero Cloud Storage (Privacy-First):** Your camera passwords, face photos, and voice clips travel over an encrypted TLS relay directly to your TV's local storage — nothing is stored in the cloud. You can rotate your pairing key anytime with **🔄 Reset Cloud Key** on your TV.
+
+---
+
 ## ✨ Key Features
 
 - **⚡ Instant Motion Corner Popup (Overlay):** Automatically pops up a live corner window over YouTube, Netflix, IPTV, or any app the moment your camera detects motion via ONVIF — without pausing what you're watching.
