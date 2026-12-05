@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Platform-Android%20TV%20(8.0%2B)-3B82F6?style=for-the-badge&logo=android" alt="Android TV"/>
   <img src="https://img.shields.io/badge/Ads-Zero%20Ads-10B981?style=for-the-badge" alt="Zero Ads"/>
   <img src="https://img.shields.io/badge/Privacy-100%25%20Local%20LAN-6366F1?style=for-the-badge" alt="100% Local"/>
-  <img src="https://img.shields.io/badge/Version-v1.0.0-F59E0B?style=for-the-badge" alt="v1.0.0"/>
+  <img src="https://img.shields.io/badge/Version-v1.1.0-F59E0B?style=for-the-badge" alt="v1.1.0"/>
 </p>
 
 ---
@@ -34,9 +34,10 @@
   - Press **`OK`** to expand to Full Screen + PTZ control.
   - Press **`Back`** to dismiss immediately (or auto-closes after your chosen timeout).
 - **🌙 Auto-Wake TV Screen Saver:** Automatically dismisses Android TV's Backdrop Screen Saver when motion occurs so you never miss who's at the door.
-- **🤖 100% On-Device AI Face Recognition & Custom Audio Greetings:**
-  - Powered by **ML Kit + MobileFaceNet** running locally on your TV — **zero cloud servers, zero monthly fees, 0% CPU when idle**.
-  - Enroll multiple family members from your phone and assign a **custom greeting text + custom voice/audio clip (MP3/WAV/M4A)** per person (plus a gentle short chime for visitors!).
+- **🤖 100% On-Device AI Face Recognition & Auto-Rotating Audio Greetings:**
+  - Powered by **ML Kit + MobileFaceNet** with **2-frame confirmation & strict quality filtering** running locally on your TV — **zero cloud servers, zero monthly fees, 0% CPU when idle**.
+  - Enroll multiple family members from your phone and upload **multiple custom voice/audio clips (MP3/WAV/M4A) per person** — KnockTV automatically rotates through their clips without repeating the same message twice in a row!
+  - Plays a crisp **Ding-Dong notification chime** on *any* motion event (customizable with your own audio clip).
 - **📱 Effortless QR Code Mobile Setup:** No typing URLs with a TV remote! Scan the QR code on your TV screen with your phone to:
   - Auto-discover ONVIF IP cameras on your Wi-Fi.
   - Auto-detect HD & SD RTSP streams, PTZ, and Motion endpoints.
@@ -69,15 +70,15 @@ Download the APK matching your Android TV device from **[Releases](../../release
 
 | File | Compatible Devices |
 |---|---|
-| **`KnockTV-v1.0.0-armeabi-v7a.apk`** | Xiaomi Mi Box S (1st Gen), Fire TV Stick (32-bit), older Android TV boxes |
-| **`KnockTV-v1.0.0-arm64-v8a.apk`** | Chromecast with Google TV, NVIDIA Shield TV, Mi Box S 2nd Gen, modern Sony / TCL / Hisense / Xiaomi Android TVs |
+| **`KnockTV-v1.1.0-armeabi-v7a.apk`** | Xiaomi Mi Box S (1st Gen), Fire TV Stick (32-bit), older Android TV boxes |
+| **`KnockTV-v1.1.0-arm64-v8a.apk`** | Chromecast with Google TV, NVIDIA Shield TV, Mi Box S 2nd Gen, modern Sony / TCL / Hisense / Xiaomi Android TVs |
 
 ### Option 1: Install via ADB (Recommended — also grants Overlay permission in 1 step)
 1. Enable **USB Debugging** on your TV (`Settings → Device Preferences → About → click Build 7 times → Developer Options → USB Debugging`).
 2. Run from your PC:
    ```bash
    adb connect <TV_IP>:5555
-   adb install -r KnockTV-v1.0.0-armeabi-v7a.apk
+   adb install -r KnockTV-v1.1.0-armeabi-v7a.apk
    adb shell appops set com.knocktv.app SYSTEM_ALERT_WINDOW allow
    adb shell pm grant com.knocktv.app android.permission.RECORD_AUDIO
    adb shell dumpsys deviceidle whitelist +com.knocktv.app
