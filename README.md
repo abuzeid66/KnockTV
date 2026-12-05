@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Platform-Android%20TV%20(8.0%2B)-3B82F6?style=for-the-badge&logo=android" alt="Android TV"/>
   <img src="https://img.shields.io/badge/Ads-Zero%20Ads-10B981?style=for-the-badge" alt="Zero Ads"/>
   <img src="https://img.shields.io/badge/Privacy-100%25%20Local%20LAN-6366F1?style=for-the-badge" alt="100% Local"/>
-  <img src="https://img.shields.io/badge/Version-v1.1.0-F59E0B?style=for-the-badge" alt="v1.1.0"/>
+  <img src="https://img.shields.io/badge/Version-v1.2.0-F59E0B?style=for-the-badge" alt="v1.2.0"/>
 </p>
 
 ---
@@ -38,10 +38,10 @@
   - Powered by **ML Kit + MobileFaceNet** with **2-frame confirmation & strict quality filtering** running locally on your TV — **zero cloud servers, zero monthly fees, 0% CPU when idle**.
   - Enroll multiple family members from your phone and upload **multiple custom voice/audio clips (MP3/WAV/M4A) per person** — KnockTV automatically rotates through their clips without repeating the same message twice in a row!
   - Plays a crisp **Ding-Dong notification chime** on *any* motion event (customizable with your own audio clip).
-- **📱 Effortless QR Code Mobile Setup:** No typing URLs with a TV remote! Scan the QR code on your TV screen with your phone to:
-  - Auto-discover ONVIF IP cameras on your Wi-Fi.
-  - Auto-detect HD & SD RTSP streams, PTZ, and Motion endpoints.
-  - Upload face photos & custom greeting sounds directly from your phone gallery.
+- **📱 Installable Cloud PWA & QR Code Mobile Setup:** No typing URLs with a TV remote! Scan the QR code on your TV screen with your phone to install the **KnockTV Remote PWA** (`https://knocktv-app.pages.dev`) — works **on your local Wi-Fi OR remotely over 4G/5G from anywhere**:
+  - Auto-discover ONVIF IP cameras & auto-detect HD/SD RTSP streams.
+  - Enroll family face photos & upload multiple auto-rotating greeting sounds directly from your phone.
+  - Trigger test popups, test chimes, and update alert settings remotely (encrypted relay — zero data stored in the cloud).
 - **🎮 Full D-Pad PTZ Control & Presets:** Pan/Tilt your camera smoothly using your TV remote's arrow keys (`↑ ↓ ← →`) and jump to saved ONVIF presets.
 - **🎤 Full-Duplex Two-Way Talk (Universal + Tapo):** Talk to visitors at the door directly from your TV remote's microphone while hearing them live:
   - **Universal ONVIF Profile T / RTSP Backchannel** (`PCMA` & `PCMU`) — works with Reolink, Hikvision, Dahua, Amcrest, Uniview, Axis, Foscam, Thingino, and **go2rtc** bridges using your regular RTSP credentials.
@@ -70,15 +70,15 @@ Download the APK matching your Android TV device from **[Releases](../../release
 
 | File | Compatible Devices |
 |---|---|
-| **`KnockTV-v1.1.0-armeabi-v7a.apk`** | Xiaomi Mi Box S (1st Gen), Fire TV Stick (32-bit), older Android TV boxes |
-| **`KnockTV-v1.1.0-arm64-v8a.apk`** | Chromecast with Google TV, NVIDIA Shield TV, Mi Box S 2nd Gen, modern Sony / TCL / Hisense / Xiaomi Android TVs |
+| **`KnockTV-v1.2.0-armeabi-v7a.apk`** | Xiaomi Mi Box S (1st Gen), Fire TV Stick (32-bit), older Android TV boxes |
+| **`KnockTV-v1.2.0-arm64-v8a.apk`** | Chromecast with Google TV, NVIDIA Shield TV, Mi Box S 2nd Gen, modern Sony / TCL / Hisense / Xiaomi Android TVs |
 
 ### Option 1: Install via ADB (Recommended — also grants Overlay permission in 1 step)
 1. Enable **USB Debugging** on your TV (`Settings → Device Preferences → About → click Build 7 times → Developer Options → USB Debugging`).
 2. Run from your PC:
    ```bash
    adb connect <TV_IP>:5555
-   adb install -r KnockTV-v1.1.0-armeabi-v7a.apk
+   adb install -r KnockTV-v1.2.0-armeabi-v7a.apk
    adb shell appops set com.knocktv.app SYSTEM_ALERT_WINDOW allow
    adb shell pm grant com.knocktv.app android.permission.RECORD_AUDIO
    adb shell dumpsys deviceidle whitelist +com.knocktv.app
@@ -118,6 +118,8 @@ Download the APK matching your Android TV device from **[Releases](../../release
 
 ---
 
-## 💬 Feedback & Support
+## 💬 Feedback, Support & Author
 
-Found a bug or tested a new camera brand? Open an **[Issue](../../issues)** and let us know your TV model and camera brand!
+- **Developed by:** **Mohamed Abuzeid** (`Aaaabuzeid@gmail.com`)
+- **Cloud Remote PWA:** https://knocktv-app.pages.dev
+- Found a bug or tested a new camera brand? Open an **[Issue](../../issues)** and let us know your TV model and camera brand!
